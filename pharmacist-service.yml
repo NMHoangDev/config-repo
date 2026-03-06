@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: pharmacist-service
+
+server:
+  port: 7025
